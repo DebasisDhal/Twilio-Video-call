@@ -1,0 +1,51 @@
+.video-wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 80vh;
+  background: #111;
+}
+
+.video-box {
+  border-radius: 10px;
+  /* overflow: hidden; */
+}
+
+.local {
+  width: 200px;
+  height: 150px;
+  position: absolute;
+  bottom: 20px;
+  /* right: 20px; */
+  border: 2px solid #fff;
+}
+
+.remote-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+    /* width: 212px; */
+
+}
+
+.remote-grid video {
+  width: 300px;
+  height: 200px;
+  border-radius: 10px;
+}
+
+.controls {
+  text-align: center;
+  margin-top: 10px;
+}
+
+button {
+  margin: 5px;
+  padding: 10px 20px;
+  border-radius: 5px;
+  background: #1a6407;
+  color: white;
+  border: none;
+}

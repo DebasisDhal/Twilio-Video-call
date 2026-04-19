@@ -1,0 +1,19 @@
+
+<div id="status" style="color: green; font-weight: bold;"></div>
+<p>{{userName}}</p>
+<div class="video-wrapper">
+  
+  <!-- Local Video -->
+  <div id="local-video" class="video-box local"></div>
+
+  <!-- Remote Participants -->
+  <div id="remote-container" class="remote-grid"></div>
+
+</div>
+
+<div class="controls">
+  <button (click)="startCall()">Start</button>
+  <button (click)="endCall()">End</button>
+  <button (click)="toggleCamera()">Toggle Camera</button>
+</div>
+
